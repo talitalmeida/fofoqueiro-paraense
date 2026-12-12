@@ -1,7 +1,7 @@
 # Fofoqueiro-paraense
 
 <div align="center">
-  <img width="75%" src="=https://github.com/talitalmeida/fofoqueiro-paraense/blob/main/capa_fp.png"/>
+  <img width="75%" src="https://github.com/talitalmeida/fofoqueiro-paraense/blob/main/capa_fp.png"/>
 </div>
 
 Este trabalho apresenta o desenvolvimento do "Fofoqueiro Paraense", um sistema voltado à simplificação de textos jornalísticos em português brasileiro com adaptação ao estilo linguístico do Pará. Para isso, construiu-se um corpus de 10 notícias extraídas de portais nacionais e regionais, com exemplos de simplificação. Foram implementadas e comparadas duas abordagens: um baseline baseado em regras léxico-sintáticas e simplificações baseadas em Modelos de Linguagem (LLMs). Os resultados evidenciam que o sistema baseado em regras sofre com limitações de concordância e naturalidade, enquanto a abordagem Few-shot (LLM) obtém mais aderência discursiva e cultural, isso demonstra que a simplificação regionalizada exige mais do que a mera substituição lexical por gírias.
